@@ -1,4 +1,4 @@
-Mit Naruto MMO Spiele startet der chinesische Publisher Oasis Games eine neue Ära für Anime-Fans: Ab heute bis zum 10. April bietet die Open Beta von Naruto Online, das MMORPG zur weltweit beliebten Anime-Marke, alles, was Fans an Naruto lieben.
+Mit Naruto [mmo spiele](http://naruto.oasgames.com/de/) startet der chinesische Publisher Oasis Games eine neue Ära für Anime-Fans: Ab heute bis zum 10. April bietet die Open Beta von Naruto Online, das MMORPG zur weltweit beliebten Anime-Marke, alles, was Fans an Naruto lieben.
  
 Komm und werde Zeuge von Narutos Wachstum im Online-Spiel zum Anime. Naruto Online lässt dich die Geschichte des Klassikers neu erleben! Als einer von fünf brandneuen Charakteren starten Spieler in spannende Abenteuer, sammeln Erfahrungspunkte, erfüllen Quests und erleben die Original-Story des Animes. Naruto selbst spielt natürlich auch eine wichtige Rolle: Spieler können bekannte Ninjas wie Sasuke, Sakura oder Kakashi aus der Serie rekrutieren, um mit ihnen ihr Team aufzubauen. Die Bindungen zwischen den Charakteren spielen dabei eine wichtige Rolle bei den Kämpfen, indem sie die Combo-Angriffe beeinflussen.
 
