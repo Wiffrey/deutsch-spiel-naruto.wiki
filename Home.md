@@ -1,1 +1,1 @@
-Welcome to the deutsch-spiel-naruto wiki!
+Wenn du dich täglich im Spiel einloggst, bekommst du einen Ninja geschenkt! Das offizielle [Naruto-Browserspiel](http://naruto.oasgames.com/de/) ist jetzt online. Melde dich jetzt bei Naruto Online an und hol dir ein tolles Geschenk! 
